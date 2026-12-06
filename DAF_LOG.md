@@ -18,3 +18,4 @@ One line per day, written by [`daily.yml`](.github/workflows/daily.yml).
 | 12 | 2026-12-03 | 23 Kislev 5787 | [Arakhin 16](https://www.sefaria.org/Arakhin.16) | Vayeshev |
 | 13 | 2026-12-04 | 24 Kislev 5787 | [Arakhin 17](https://www.sefaria.org/Arakhin.17) | Vayeshev |
 | 14 | 2026-12-05 | 25 Kislev 5787 | [Arakhin 18](https://www.sefaria.org/Arakhin.18) | Vayeshev |
+| 15 | 2026-12-06 | 26 Kislev 5787 | [Arakhin 19](https://www.sefaria.org/Arakhin.19) | Miketz |
