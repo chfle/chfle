@@ -29,8 +29,8 @@ hardware, behind my own perimeter, with my own keys.
 ## Today's daf
 
 <!-- DAILY:START -->
-<!-- updated 2026-12-07 15:36 UTC -->
-📖 **[Arakhin 20](https://www.sefaria.org/Arakhin.20)** &nbsp;·&nbsp; 27 Kislev 5787 &nbsp;·&nbsp; Parashat Miketz &nbsp;·&nbsp; day **16** of the [log](./DAF_LOG.md)
+<!-- updated 2026-12-08 15:38 UTC -->
+📖 **[Arakhin 21](https://www.sefaria.org/Arakhin.21)** &nbsp;·&nbsp; 28 Kislev 5787 &nbsp;·&nbsp; Parashat Miketz &nbsp;·&nbsp; day **17** of the [log](./DAF_LOG.md)
 <!-- DAILY:END -->
 
 ## Stack — the honest version
