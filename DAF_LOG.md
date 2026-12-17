@@ -28,3 +28,4 @@ One line per day, written by [`daily.yml`](.github/workflows/daily.yml).
 | 22 | 2026-12-13 | 3 Tevet 5787 | [Arakhin 26](https://www.sefaria.org/Arakhin.26) | Vayigash |
 | 23 | 2026-12-14 | 4 Tevet 5787 | [Arakhin 27](https://www.sefaria.org/Arakhin.27) | Vayigash |
 | 24 | 2026-12-16 | 6 Tevet 5787 | [Arakhin 29](https://www.sefaria.org/Arakhin.29) | Vayigash |
+| 25 | 2026-12-17 | 7 Tevet 5787 | [Arakhin 30](https://www.sefaria.org/Arakhin.30) | Vayigash |
