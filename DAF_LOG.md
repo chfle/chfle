@@ -34,3 +34,4 @@ One line per day, written by [`daily.yml`](.github/workflows/daily.yml).
 | 28 | 2026-12-20 | 10 Tevet 5787 | [Arakhin 33](https://www.sefaria.org/Arakhin.33) | Vayechi |
 | 29 | 2026-12-21 | 11 Tevet 5787 | [Arakhin 34a](https://www.sefaria.org/Arakhin.34a) | Vayechi |
 | 30 | 2026-12-22 | 12 Tevet 5787 | [Temurah 2](https://www.sefaria.org/Temurah.2) | Vayechi |
+| 31 | 2026-12-23 | 13 Tevet 5787 | [Temurah 3](https://www.sefaria.org/Temurah.3) | Vayechi |
