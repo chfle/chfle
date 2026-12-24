@@ -1,5 +1,5 @@
 <p align="center">
-  Christian Lehnert &nbsp;·&nbsp; Backend & Security &nbsp;·&nbsp; Self-hosting since 2012 &nbsp;·&nbsp; 🇨🇭
+  Christian Lehnert &nbsp;·&nbsp; Infrastructure · DevOps · SRE &nbsp;·&nbsp; Self-hosting since 2012 &nbsp;·&nbsp; 🇨🇭
 </p>
 
 <p align="center">
@@ -10,10 +10,11 @@
 
 ## whoami
 
-Software developer with a security focus. Java / Spring Boot, .NET / EF Core,
-TypeScript, Python. Daily on Debian + i3 + tmux + HHKB. Daf Yomi reader.
+Linux and infrastructure engineer with a security focus: system administration,
+automation, vulnerability management and keeping things running. Everything as code,
+every change through a pipeline. Daily on Debian + i3 + tmux + HHKB. Daf Yomi reader.
 
-I build things and self-host them. If a service runs on `c0xl.ch`, it runs on my own
+I run my own infrastructure. If a service runs on `c0xl.ch`, it runs on my own
 hardware, behind my own perimeter, with my own keys.
 
 ## Currently
@@ -23,8 +24,14 @@ hardware, behind my own perimeter, with my own keys.
   ![chat.c0xl.ch](https://status.c0xl.ch/api/badge/2/status?style=flat-square&label=xmpp)
   ![sync.c0xl.ch](https://status.c0xl.ch/api/badge/3/status?style=flat-square&label=vpn)
   ![pdf.c0xl.ch](https://status.c0xl.ch/api/badge/4/status?style=flat-square&label=pdf-mcp)
+- **Infrastructure as code** — about 30 Linux hosts (Proxmox, Kubernetes, VPS) managed
+  with Ansible. Every change goes git → merge request → CI → AWX, nothing by hand
+- **CVE management** — Wazuh, DefectDojo with CISA KEV and EPSS prioritisation,
+  SBOMs in Dependency-Track, Renovate for image pins. Public patch notes:
+  [c0xl.ch/patching](https://c0xl.ch/patching)
+- **Observability** — Prometheus, Grafana, Loki, Uptime Kuma, alerting by mail
+- **Homelab** — Proxmox on Dell VRTX (M630 blades), Proxmox Backup Server, offsite backups
 - **MCP servers** — `pdf.c0xl.ch` (Word→PDF), more in the queue
-- **Homelab** — Proxmox cluster on Dell VRTX (3× M630 blades)
 
 ## Today's daf
 
@@ -37,12 +44,13 @@ hardware, behind my own perimeter, with my own keys.
 
 | Domain | Tools I actually use |
 |---|---|
-| **Languages** | Java · C# · TypeScript · Python · Bash |
-| **Backend** | Spring Boot · Spring Security · .NET / EF Core · Node.js |
-| **Data** | PostgreSQL · MariaDB · Redis |
-| **Infra** | Debian · Docker · Proxmox · Caddy · WireGuard · `wstunnel` |
-| **Network** | Cisco Catalyst · MikroTik RouterOS · VLAN / ZBFW design |
-| **Security** | Web app pentesting · network hardening · self-hosted everything |
+| **Linux / Admin** | Debian · RHEL · systemd · Proxmox VE · Proxmox Backup Server |
+| **Automation / IaC** | Ansible · AWX · OpenTofu · GitLab CI · Renovate |
+| **Containers** | Docker · Kubernetes (k3s) · Rancher |
+| **Observability / SRE** | Prometheus · Grafana · Loki · Uptime Kuma · runbooks · postmortems |
+| **Security / CVE** | Wazuh · DefectDojo · Dependency-Track · CISA KEV · EPSS · hardening · incident response |
+| **Network** | Cisco Catalyst · MikroTik RouterOS · VLAN / ZBFW design · WireGuard · NetBird · Caddy |
+| **Languages** | Bash · Python · YAML / Jinja2 · Java · C# · TypeScript |
 | **Editor** | Vim · IntelliJ · Rider |
 
 ## Contact
