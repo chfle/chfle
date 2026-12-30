@@ -41,3 +41,4 @@ One line per day, written by [`daily.yml`](.github/workflows/daily.yml).
 | 35 | 2026-12-27 | 17 Tevet 5787 | [Temurah 7](https://www.sefaria.org/Temurah.7) | Shemot |
 | 36 | 2026-12-28 | 18 Tevet 5787 | [Temurah 8](https://www.sefaria.org/Temurah.8) | Shemot |
 | 37 | 2026-12-29 | 19 Tevet 5787 | [Temurah 9](https://www.sefaria.org/Temurah.9) | Shemot |
+| 38 | 2026-12-30 | 20 Tevet 5787 | [Temurah 10](https://www.sefaria.org/Temurah.10) | Shemot |

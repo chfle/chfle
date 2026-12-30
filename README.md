@@ -36,8 +36,8 @@ hardware, behind my own perimeter, with my own keys.
 ## Today's daf
 
 <!-- DAILY:START -->
-<!-- updated 2026-12-29 12:43 UTC -->
-📖 **[Temurah 9](https://www.sefaria.org/Temurah.9)** &nbsp;·&nbsp; 19 Tevet 5787 &nbsp;·&nbsp; Parashat Shemot &nbsp;·&nbsp; day **37** of the [log](./DAF_LOG.md)
+<!-- updated 2026-12-30 11:58 UTC -->
+📖 **[Temurah 10](https://www.sefaria.org/Temurah.10)** &nbsp;·&nbsp; 20 Tevet 5787 &nbsp;·&nbsp; Parashat Shemot &nbsp;·&nbsp; day **38** of the [log](./DAF_LOG.md)
 <!-- DAILY:END -->
 
 ## Stack — the honest version
